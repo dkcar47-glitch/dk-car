@@ -14,4 +14,4 @@
 4. Thêm ảnh: vào `images/cars` → Add file → Upload files, rồi ghi `"img": "images/cars/vf3.jpg"` trong `cars.json`.
 
 ## Thay địa chỉ trang
-Sau khi Vercel cấp địa chỉ thật (hoặc khi gắn tên miền riêng), tìm và thay `https://dk-car-bmt.vercel.app` ở: `index.html` (4 chỗ), `robots.txt`, `sitemap.xml`.
+Sau khi Vercel cấp địa chỉ thật (hoặc khi gắn tên miền riêng), tìm và thay `https://dk-car.vercel.app` ở: `index.html` (4 chỗ), `robots.txt`, `sitemap.xml`.

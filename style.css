@@ -83,3 +83,5 @@ footer .tel{font-size:22px;font-weight:700;color:var(--gold);letter-spacing:.02e
 .hbtn{padding:9px 20px;font-size:15px}
 .again{margin:14px 0 0}
 .again a{color:var(--gold)}
+
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
