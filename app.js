@@ -37,7 +37,11 @@ f.addEventListener("submit",function(e){
   var text="ĐẶT XE DK CAR\nHọ tên: "+v("name")+"\nSĐT: "+phone+"\nĐịa chỉ: "+v("addr")+"\nXe thuê: "+v("car")+(car?" ("+money(car.p)+"/ngày)":"")+"\nNhận xe: "+fmt(v("from"))+"\nTrả xe: "+fmt(v("to"))+(v("note")?"\nGhi chú: "+v("note"):"");
   $("msg").textContent=text;
   try{navigator.clipboard.writeText(text)}catch(x){}
+  var ms=$("mailst");ms.textContent="Đang gửi yêu cầu đến DK CAR...";
+  fetch("/api/book",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:v("name"),phone:phone,addr:v("addr"),car:v("car"),from:v("from"),to:v("to"),note:v("note"),website:f.website.value})})
+    .then(function(r){ms.textContent=r.ok?"DK CAR đã nhận được yêu cầu của bạn và sẽ liên hệ sớm.":"Chưa gửi được yêu cầu. Vui lòng nhắn qua trang Facebook hoặc gọi 0962788869."})
+    .catch(function(){ms.textContent="Chưa gửi được yêu cầu. Vui lòng nhắn qua trang Facebook hoặc gọi 0962788869."});
   f.style.display="none";done.style.display="block";
-  window.open("https://zalo.me/0962788869","_blank","noopener");
+  window.open("https://www.facebook.com/profile.php?id=61563888350752","_blank","noopener");
 });
 $("again").addEventListener("click",function(e){e.preventDefault();f.reset();done.style.display="none";f.style.display="block"});
