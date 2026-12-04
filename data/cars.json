@@ -1,0 +1,76 @@
+{
+  "cars": [
+    {
+      "n": "VinFast VF3",
+      "t": "Mini xe điện, 4 chỗ",
+      "d": "Nhỏ gọn, dễ lái, dễ đỗ. Hợp đi phố, đi chợ và di chuyển cá nhân.",
+      "s": [
+        "4 chỗ",
+        "~210 km/sạc",
+        "Mini"
+      ],
+      "p": 550000,
+      "img": ""
+    },
+    {
+      "n": "VinFast VF5",
+      "t": "SUV cỡ nhỏ, 5 chỗ",
+      "d": "Gầm cao, thiết kế trẻ trung, tiết kiệm. Lựa chọn linh hoạt cho gia đình nhỏ.",
+      "s": [
+        "5 chỗ",
+        "~320 km/sạc",
+        "SUV cỡ A"
+      ],
+      "p": 800000,
+      "img": ""
+    },
+    {
+      "n": "VinFast VF6",
+      "t": "SUV cỡ B, 5 chỗ",
+      "d": "Rộng rãi, nhiều tiện nghi và an toàn. Cân bằng giữa chi phí và trải nghiệm.",
+      "s": [
+        "5 chỗ",
+        "~380–400 km/sạc",
+        "SUV cỡ B"
+      ],
+      "p": 1000000,
+      "img": ""
+    },
+    {
+      "n": "VinFast VF8",
+      "t": "SUV cỡ D, 5 chỗ",
+      "d": "Rộng, mạnh mẽ, cabin cao cấp. Phù hợp đi xa, đi Tây Nguyên thoải mái.",
+      "s": [
+        "5 chỗ",
+        "~460 km/sạc",
+        "SUV cỡ D"
+      ],
+      "p": 1400000,
+      "img": ""
+    },
+    {
+      "n": "VinFast Limo Green",
+      "t": "MPV 7 chỗ",
+      "d": "Khoang rộng, bền bỉ, chạy êm. Hợp đi nhóm đông, đi tỉnh và chở hành lý.",
+      "s": [
+        "7 chỗ",
+        "~450 km/sạc",
+        "MPV"
+      ],
+      "p": 1200000,
+      "img": ""
+    },
+    {
+      "n": "VinFast MPV 7",
+      "t": "MPV 7 chỗ, bản gia đình",
+      "d": "Thiết kế hiện đại, nội thất tiện nghi cho cả nhà. Ghế rộng, đi xa vẫn thoải mái.",
+      "s": [
+        "7 chỗ",
+        "~450 km/sạc",
+        "MPV"
+      ],
+      "p": 1200000,
+      "img": ""
+    }
+  ]
+}
