@@ -1,7 +1,6 @@
 // Nhận yêu cầu đặt xe và gửi mail cho chủ xe qua Resend.
 // Khóa API và email nhận nằm trong Environment Variables của Vercel, không nằm trong mã.
-const ALLOWED = ["https://dk-car.vercel.app"]; // thêm tên miền riêng vào đây khi có
-const hits = new Map();
+const ALLOWED = ["https://thuexedienbmt.com", "https://www.thuexedienbmt.com", "https://dk-car.vercel.app"];const hits = new Map();
 
 function esc(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
