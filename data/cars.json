@@ -22,7 +22,7 @@
         "SUV cỡ A"
       ],
       "p": 800000,
-      "img": ""
+      "img": "images/cars/vf5.jpg"
     },
     {
       "n": "VinFast VF6",
@@ -34,7 +34,7 @@
         "SUV cỡ B"
       ],
       "p": 1000000,
-      "img": ""
+      "img": "images/cars/vf6.jpg"
     },
     {
       "n": "VinFast VF8",
@@ -46,7 +46,7 @@
         "SUV cỡ D"
       ],
       "p": 1400000,
-      "img": ""
+      "img": "images/cars/vf8.jpg"
     },
     {
       "n": "VinFast Limo Green",
@@ -58,7 +58,7 @@
         "MPV"
       ],
       "p": 1200000,
-      "img": ""
+      "img": "images/cars/limogreen.jpg"
     },
     {
       "n": "VinFast MPV 7",
@@ -70,7 +70,7 @@
         "MPV"
       ],
       "p": 1200000,
-      "img": ""
+      "img": "images/cars/mpv7.jpg"
     }
   ]
 }
